@@ -2,6 +2,10 @@
 // Nội dung lấy theo bảng so sánh ở trang Tính năng: phân chia tính năng hoặc giá thay đổi thì sửa cả hai nơi.
 import { withBase } from 'vitepress'
 import { ArrowRight, Check } from 'lucide-vue-next'
+import { data } from '../../../docs/docs/releases/releases.data'
+
+const latestFree = data.projects.dotman?.releases.find((release) => release.latest)
+const latestPremium = data.projects.premium?.releases.find((release) => release.latest)
 
 const DISCORD = 'https://minevn.net/studio'
 
@@ -33,6 +37,7 @@ const PREMIUM = [
     <div class="plans">
       <article class="plan home-card">
         <h3 class="name">Miễn phí</h3>
+        <a v-if="latestFree" class="version" :href="withBase('/docs/releases/dotman')">Phiên bản mới nhất: {{ latestFree.tag }}</a>
         <div class="price"><span class="amount">0đ</span></div>
         <p class="sub">Mã nguồn mở trên GitHub</p>
         <ul class="list">
@@ -47,6 +52,7 @@ const PREMIUM = [
       <article class="plan premium home-card">
         <span class="ribbon">Đầy đủ nhất</span>
         <h3 class="name">Premium</h3>
+        <a v-if="latestPremium" class="version" :href="withBase('/docs/releases/premium')">Phiên bản mới nhất: {{ latestPremium.tag }}</a>
         <div class="price"><span class="amount">349.000đ</span></div>
         <p class="sub">Mua và nhận license tại Discord MineVN Studio</p>
         <ul class="list">
@@ -118,6 +124,17 @@ const PREMIUM = [
 
 .price {
   margin-top: 8px;
+}
+
+.version {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.version:hover {
+  text-decoration: underline;
 }
 
 .amount {

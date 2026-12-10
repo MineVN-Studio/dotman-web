@@ -1,6 +1,6 @@
 ---
 title: Nạp thẻ cào tự động cho server Minecraft
-description: 'Cấu hình plugin nạp thẻ cào DotMan cho server Minecraft: Chọn cổng gạch thẻ Card2K, TheSieuRe, GameBank, mệnh giá, lệnh thưởng và giao diện nạp thẻ.'
+description: 'Cấu hình plugin nạp thẻ cào DotMan cho server Minecraft: Chọn cổng gạch thẻ Card2K, TheSieuRe, mệnh giá, lệnh thưởng và giao diện nạp thẻ.'
 ---
 
 # Nạp thẻ cào cho server Minecraft
@@ -9,7 +9,7 @@ DotMan là plugin nạp thẻ cào tự động cho server Minecraft: Người c
 
 - **Nhà mạng:** Viettel, Mobifone, Vinaphone, Vietnamobile, cùng thẻ game Garena, Zing, Vcoin và Gate.
   - Bật/tắt từng loại tại [Loại thẻ chấp nhận](#loai-the-chap-nhan).
-- **Cổng gạch thẻ:** Card2K, TheSieuRe và GameBank.
+- **Cổng gạch thẻ:** Card2K và TheSieuRe.
   - Bản Premium thêm GachThe1s và GachThe5s.
 
 ## Chọn cổng gạch thẻ
@@ -24,7 +24,6 @@ provider: card2k
 |------------|---------------|--------------------|---------|
 | `card2k` | `providers/card2k.yml` | `partner-id`, `partner-key` | MineVN Studio khuyên dùng <br>https://card2k.net/</br> |
 | `thesieure` | `providers/thesieure.yml` | `partner-id`, `partner-key` | https://thesieure.com/ |
-| `gamebank` | `providers/gamebank.yml` | `merchant_id`, `api_user`, `api_password` | |
 | `gachthe1s` | `providers/gachthe1s.yml` | `partner-id`, `partner-key` | <Badge type="tip" text="Premium" /> |
 | `gachthe5s` | `providers/gachthe5s.yml` | `api-key` | <Badge type="tip" text="Premium" /> |
 

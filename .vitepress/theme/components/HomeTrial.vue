@@ -4,7 +4,8 @@ const STEPS = ['Tham gia Discord MineVN Studio', 'Mở ticket đăng ký dùng t
 </script>
 
 <template>
-  <section id="dung-thu" class="home-section home-trial" aria-labelledby="home-trial-title">
+  <section id="dung-thu" class="home-section home-offer home-trial" aria-labelledby="home-trial-title">
+    <p class="trial-prompt">Hoặc bạn muốn trải nghiệm thử trước?</p>
     <div class="panel">
       <div class="days" aria-hidden="true">
         <span class="free">Miễn phí</span>
@@ -37,33 +38,30 @@ const STEPS = ['Tham gia Discord MineVN Studio', 'Mở ticket đăng ký dùng t
 </template>
 
 <style scoped>
-.home-section.home-trial {
-  padding-bottom: 0;
-  scroll-margin-top: calc(var(--vp-nav-height) + 8px);
+.VPHome .home-section.home-trial {
+  padding-top: 32px;
 }
 
-.panel {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+.home-trial > .trial-prompt {
+  display: flex;
   align-items: center;
-  gap: 28px;
-  padding: 28px 24px;
-  border: 1px solid var(--vp-c-brand-soft);
-  border-radius: 20px;
-  background-color: var(--vp-c-bg-soft);
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 24px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
 }
 
-@media (min-width: 720px) {
-  .panel {
-    grid-template-columns: 190px minmax(0, 1fr);
-    gap: 32px;
-    padding: 40px;
-  }
+.trial-prompt::before,
+.trial-prompt::after {
+  content: '';
+  flex: 0 1 64px;
+  height: 1px;
+  background-color: var(--vp-c-divider);
 }
 
 .days {
-  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -90,54 +88,6 @@ const STEPS = ['Tham gia Discord MineVN Studio', 'Mở ticket đăng ký dùng t
 .unit {
   font-size: 15px;
   font-weight: 600;
-  color: var(--vp-c-text-2);
-}
-
-.body {
-  position: relative;
-}
-
-.eyebrow {
-  display: block;
-  margin-bottom: 8px;
-  color: var(--vp-c-brand-1);
-  font-size: 15px;
-  font-weight: 600;
-}
-
-h2 {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: 26px;
-  font-weight: 700;
-  line-height: 1.3;
-  letter-spacing: -0.2px;
-}
-
-@media (min-width: 720px) {
-  h2 {
-    font-size: 30px;
-  }
-}
-
-.hl {
-  color: var(--vp-c-brand-1);
-}
-
-.btn {
-  transition: color 0.25s, border-color 0.25s, background-color 0.25s, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-}
-
-.body p {
-  margin: 12px 0 0;
-  max-width: 640px;
-  font-size: 15px;
-  line-height: 1.7;
   color: var(--vp-c-text-2);
 }
 
@@ -175,55 +125,5 @@ h2 {
   color: var(--vp-c-brand-1);
   font-size: 12px;
   font-weight: 700;
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 24px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 0 20px;
-  border: 1px solid transparent;
-  border-radius: 20px;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 38px;
-  text-decoration: none;
-}
-
-.btn.brand {
-  border-color: var(--vp-button-brand-border);
-  background-color: var(--vp-button-brand-bg);
-  color: var(--vp-button-brand-text);
-}
-
-.btn.brand:hover {
-  border-color: var(--vp-button-brand-hover-border);
-  background-color: var(--vp-button-brand-hover-bg);
-  color: var(--vp-button-brand-hover-text);
-}
-
-.btn.alt {
-  border-color: var(--vp-button-alt-border);
-  background-color: var(--vp-button-alt-bg);
-  color: var(--vp-button-alt-text);
-}
-
-.btn.alt:hover {
-  border-color: var(--vp-button-alt-hover-border);
-  background-color: var(--vp-button-alt-hover-bg);
-  color: var(--vp-button-alt-hover-text);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .btn,
-  .btn:hover {
-    transition: none;
-    transform: none;
-  }
 }
 </style>

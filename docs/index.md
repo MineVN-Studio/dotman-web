@@ -89,6 +89,8 @@ Xem đầy đủ tính năng và so sánh giữa bản miễn phí với Premium
 
 <HomePricing />
 
+<HomeKingHost />
+
 <HomeTrial />
 
 <HomeStats />
@@ -113,9 +115,11 @@ Có. Chủ server chưa từng sử dụng DotMan được **dùng thử miễn 
 
 <FaqItem q="Mua bản Premium ở đâu và giá bao nhiêu?">
 
-Bản Premium có giá **349.000đ**, mua và tải tại [Discord MineVN Studio](https://minevn.net/studio).
+License Premium phổ thông có giá **349.000đ**, mua và tải tại [Discord MineVN Studio](https://minevn.net/studio).
 
 Sau khi mua, lấy license key bằng lệnh `/license list` của bot **@MineVN Studio**, điền vào mục `license` trong `config.yml` rồi restart server. Xem thêm tại [Cài đặt](/docs/huong-dan/cai-dat#cai-dat-dotman).
+
+Nếu máy chủ của bạn chạy trên [KingHost](https://kinghost.vn/), xem [chương trình DotMan x KingHost](#license-kinghost).
 
 </FaqItem>
 
@@ -133,7 +137,7 @@ Xem chi tiết tại [Yêu cầu hệ thống](/docs/huong-dan/gioi-thieu#yeu-ca
 
 <FaqItem q="DotMan hỗ trợ những cổng thanh toán nào?">
 
-- **Thẻ cào:** Card2K, TheSieuRe, GameBank ở bản miễn phí. Bản Premium thêm GachThe1s và GachThe5s.
+- **Thẻ cào:** Card2K và TheSieuRe ở bản miễn phí. Bản Premium thêm GachThe1s và GachThe5s.
 - **Chuyển khoản ngân hàng** (Premium): MBBank, PayOS, SePay và Payment Service.
 
 Chủ server chọn cổng đang dùng trong file cấu hình, xem [Nạp thẻ cào](/docs/nap-tien/the-cao#chon-cong-gach-the) và [Chuyển khoản ngân hàng](/docs/nap-tien/ngan-hang).

@@ -14,7 +14,7 @@ const TARGETS: Target[] = [
   { selector: '.VPHome .home-section:not(.home-more) > h2, .VPHome .home-section:not(.home-more) > p', step: 0, per: 1 },
   { selector: '.VPHome .VPFeature', step: 90, per: 3 },
   { selector: '.VPHome .home-more', step: 0, per: 1 },
-  { selector: '.VPHome .home-trial', step: 0, per: 1 },
+  { selector: '.VPHome .home-offer', step: 0, per: 1 },
   { selector: '.VPHome .home-stats .head', step: 0, per: 1 },
   { selector: '.VPHome .home-stats .card', step: 90, per: 2 },
   { selector: '.VPHome .home-gateways .tile', step: 70, per: 3 },

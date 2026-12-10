@@ -11,6 +11,8 @@ import FaqItem from './components/FaqItem.vue'
 import HomeGateways from './components/HomeGateways.vue'
 import HomeFaq from './components/HomeFaq.vue'
 import HomeIntro from './components/HomeIntro.vue'
+import HomeKingHost from './components/HomeKingHost.vue'
+import HomeKingHostBanner from './components/HomeKingHostBanner.vue'
 import HomeOutro from './components/HomeOutro.vue'
 import HomePricing from './components/HomePricing.vue'
 import HomeQuickStart from './components/HomeQuickStart.vue'
@@ -79,6 +81,7 @@ export default {
       })
       return () =>
         h(DefaultTheme.Layout, null, {
+          'home-hero-before': () => h(HomeKingHostBanner),
           'home-features-before': () => h(HomeIntro),
           'layout-bottom': () => (frontmatter.value.layout === 'home' ? h(SiteFooter) : null),
         })
@@ -88,6 +91,7 @@ export default {
     app.component('FaqItem', FaqItem)
     app.component('HomeFaq', HomeFaq)
     app.component('HomeGateways', HomeGateways)
+    app.component('HomeKingHost', HomeKingHost)
     app.component('HomeOutro', HomeOutro)
     app.component('HomePricing', HomePricing)
     app.component('HomeQuickStart', HomeQuickStart)

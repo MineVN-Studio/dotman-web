@@ -10,7 +10,7 @@ const latestPremium = data.projects.premium?.releases.find((release) => release.
 const DISCORD = 'https://minevn.net/studio'
 
 const FREE = [
-  'Nạp thẻ cào tự động qua Card2K, TheSieuRe, GameBank',
+  'Nạp thẻ cào tự động qua Card2K và TheSieuRe',
   'Nạp thủ công cho người chơi',
   'Lịch khuyến mãi và thông báo khuyến mãi',
   'Mốc nạp và top nạp toàn thời gian',
@@ -50,7 +50,7 @@ const PREMIUM = [
       </article>
 
       <article class="plan premium home-card">
-        <span class="ribbon">Đầy đủ nhất</span>
+        <span class="ribbon">Phổ thông</span>
         <h3 class="name">Premium</h3>
         <a v-if="latestPremium" class="version" :href="withBase('/docs/releases/premium')">Phiên bản mới nhất: {{ latestPremium.tag }}</a>
         <div class="price"><span class="amount">349.000đ</span></div>
@@ -237,7 +237,7 @@ const PREMIUM = [
   color: var(--vp-button-alt-hover-text);
 }
 
-/* dòng phụ dưới nút: hai thẻ cùng cấu trúc và cùng chiều cao nên hai nút luôn nằm ngang hàng */
+/* dòng phụ giữ hai nút chính nằm ngang hàng */
 .trial,
 .hint {
   display: flex;

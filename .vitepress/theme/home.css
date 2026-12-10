@@ -5,6 +5,7 @@
   --home-a: #1fae68;
   --home-b: #e9a915;
   --home-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --kinghost-gold: #f7bd18;
 }
 
 .dark {
@@ -131,6 +132,119 @@ a.home-card {
 a.home-card:hover {
   transform: translateY(-3px);
   border-color: var(--vp-c-brand-1);
+}
+
+.home-offer {
+  scroll-margin-top: calc(var(--vp-nav-height) + 8px);
+}
+
+.home-offer .panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  padding: 28px 24px;
+  border: 1px solid var(--offer-border, var(--vp-c-brand-soft));
+  border-radius: 20px;
+  background-color: var(--vp-c-bg-soft);
+}
+
+.home-offer .eyebrow,
+.home-offer .hl {
+  color: var(--offer-accent, var(--vp-c-brand-1));
+}
+
+.home-offer .eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.VPHome .home-offer h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.2px;
+}
+
+.home-offer .body p {
+  margin: 12px 0 0;
+  max-width: 640px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+
+.home-offer .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.home-offer .btn {
+  display: inline-block;
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 38px;
+  text-align: center;
+  text-decoration: none;
+  transition: color 0.25s, border-color 0.25s, background-color 0.25s, transform 0.3s var(--home-ease);
+}
+
+.home-offer .btn:hover {
+  transform: translateY(-2px);
+}
+
+.home-offer .btn.brand {
+  border-color: var(--vp-button-brand-border);
+  background-color: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text);
+}
+
+.home-offer .btn.brand:hover {
+  border-color: var(--vp-button-brand-hover-border);
+  background-color: var(--vp-button-brand-hover-bg);
+  color: var(--vp-button-brand-hover-text);
+}
+
+.home-offer .btn.alt {
+  border-color: var(--vp-button-alt-border);
+  background-color: var(--vp-button-alt-bg);
+  color: var(--vp-button-alt-text);
+}
+
+.home-offer .btn.alt:hover {
+  border-color: var(--vp-button-alt-hover-border);
+  background-color: var(--vp-button-alt-hover-bg);
+  color: var(--vp-button-alt-hover-text);
+}
+
+@media (min-width: 720px) {
+  .home-offer .panel {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 32px;
+    padding: 40px;
+  }
+
+  .VPHome .home-offer h2 {
+    font-size: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-offer .btn,
+  .home-offer .btn:hover {
+    transition: none;
+    transform: none;
+  }
 }
 
 .home-tag {

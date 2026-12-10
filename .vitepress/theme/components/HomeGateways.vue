@@ -16,7 +16,6 @@ const BANK_LINK = '/docs/nap-tien/ngan-hang#cong-thanh-toan-ngan-hang'
 const CARDS: Gateway[] = [
   { id: 'card2k', name: 'Card2K', note: 'MineVN Studio khuyên dùng' },
   { id: 'thesieure', name: 'TheSieuRe' },
-  { id: 'gamebank', name: 'GameBank' },
   { id: 'gachthe1s', name: 'GachThe1s', premium: true },
   { id: 'gachthe5s', name: 'GachThe5s', premium: true },
 ]

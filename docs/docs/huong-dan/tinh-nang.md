@@ -21,7 +21,7 @@ Danh sách đầy đủ tính năng của DotMan, ở hai phiên bản miễn ph
   - Bật/tắt từng loại thẻ: Viettel, Mobifone, Vinaphone, Vietnamobile, Garena, Zing, Vcoin, Gate.
   - Tùy chỉnh point và lệnh thưởng theo từng mệnh giá.
 - **[Hỗ trợ nhiều cổng gạch thẻ](/docs/nap-tien/the-cao#chon-cong-gach-the)**
-  - `card2k`, `thesieure`, `gamebank`.
+  - `card2k`, `thesieure`.
   - `gachthe1s`, `gachthe5s` <Badge type="tip" text="Premium" />.
 - **[Nạp thủ công](/docs/nap-tien/thu-cong)**
   - Ghi nhận khoản nạp từ kênh khác, tính point theo công thức hoặc theo mệnh giá thẻ.
@@ -120,7 +120,7 @@ Các công cụ giúp dễ dàng tạo khuyến mãi, khung thời gian, mốc n
 |-----------|:--------:|:-------:|
 | **Giá** | **Miễn phí** | **349.000đ** |
 | [Nạp thẻ cào](/docs/nap-tien/the-cao) qua giao diện hoặc lệnh nạp nhanh | ✅ | ✅ |
-| Cổng gạch thẻ | `card2k`, `thesieure`,<br />`gamebank` | Thêm `gachthe1s`,<br />`gachthe5s` |
+| Cổng gạch thẻ | `card2k`, `thesieure` | Thêm `gachthe1s`,<br />`gachthe5s` |
 | [Chuyển khoản ngân hàng](/docs/nap-tien/ngan-hang) qua mã QR | ❌ | ✅ |
 | [Nạp thủ công](/docs/nap-tien/thu-cong) | ✅ | ✅ |
 | Cooldown, chặn gửi thẻ lỗi liên tục | ❌ | ✅ |

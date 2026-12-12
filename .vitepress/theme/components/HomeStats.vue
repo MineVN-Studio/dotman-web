@@ -317,7 +317,7 @@ const distributions = computed(() => {
         <ul class="bars">
           <li v-for="r in d.rows" :key="r.name + (r.tag ?? '')">
             <span class="name">
-              {{ r.name }}
+              <span class="name-text">{{ r.name }}</span>
               <span v-if="r.tag" class="tag" :class="r.tag.toLowerCase()">{{ r.tag }}</span>
             </span>
             <span class="track">
@@ -493,12 +493,16 @@ const distributions = computed(() => {
 
 .name {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 2px 6px;
   min-width: 0;
-  overflow: hidden;
-  white-space: nowrap;
   color: var(--vp-c-text-1);
+}
+
+.name-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .tag {
